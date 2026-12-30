@@ -3,7 +3,7 @@
 고양이 친구들과 한 판, 냥냥이 방 동네 맞고 — 폰 홈 화면에 설치해 오프라인에서도 즐길 수 있는 맞고(고스톱) 게임 PWA입니다.
 
 - 라이브: https://jong1296-a11y.github.io/nyang-matgo/
-- 마지막 빌드: 2026-12-07
+- 마지막 빌드: 2026-12-30
 
 ## 설치
 
@@ -15,7 +15,7 @@
 | --- | --- |
 | `index.html` | 게임 본체 (화투패·고양이 캐릭터·🌐 한/영 전환·localStorage 저장 `aria_nyang_matgo_v1`) |
 | `manifest.webmanifest` | 앱 이름·아이콘·standalone 설정 |
-| `sw.js` | 오프라인 캐시 `nyang-matgo-pwa-v1` (cache-first, 내비게이션은 index.html 폴백) |
+| `sw.js` | 오프라인 캐시 `nyang-matgo-pwa-v2` (cache-first, 내비게이션은 index.html 폴백) |
 | `icon-192.png` / `icon-512.png` / `apple-touch-icon.png` | 홈 화면 아이콘 |
 
 ## 고친 뒤 다시 배포하는 법
