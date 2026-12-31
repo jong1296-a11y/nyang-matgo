@@ -1,5 +1,5 @@
 /* 냥냥이 방 동네 맞고 — offline cache */
-const CACHE = 'nyang-matgo-pwa-v2';
+const CACHE = 'nyang-matgo-pwa-v3';
 const ASSETS = [
   './',
   './index.html',
